@@ -1,6 +1,8 @@
 # ✨ MonoMagic  
 ### _Turn photos into stylish monochrome art — right in your browser_
 
+link: https://triloux.github.io/monochrome/
+
 MonoMagic transforms any image into a beautiful, artistic **monochrome color style** using curated palettes inspired by retro tech, printmaking, and vaporwave culture.
 
 No servers, no uploads — all processing happens locally in your browser.
